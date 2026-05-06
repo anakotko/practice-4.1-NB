@@ -1,6 +1,7 @@
 import java.util.Scanner;
 
 public class WhileTaskSolver {
+    static Scanner scanner = new Scanner(System.in);
     public static void main(String[] args) {
 //        calculatingTheFactorial();
 //        printEvenNumber();
@@ -8,8 +9,6 @@ public class WhileTaskSolver {
     }
 
     public static void calculatingTheFactorial() {
-        Scanner scanner = new Scanner(System.in);
-
         int n = scanner.nextInt();
         int result = 1;
         int i = 1;
@@ -23,8 +22,6 @@ public class WhileTaskSolver {
     }
 
     public static void printEvenNumber() {
-        Scanner scanner = new Scanner(System.in);
-
         int n = scanner.nextInt();
         int i = 1;
 
@@ -37,8 +34,6 @@ public class WhileTaskSolver {
     }
 
     public static void countdown() {
-        Scanner scanner = new Scanner(System.in);
-
         int n = scanner.nextInt();
 
         while (n >=1) {

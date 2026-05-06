@@ -1,6 +1,7 @@
 import java.util.Scanner;
 
 public class DoWhileTaskSolver {
+    static Scanner scanner = new Scanner(System.in);
     public static void main(String[] args) {
  //       findMax();
 //        checkPassword();
@@ -10,8 +11,6 @@ public class DoWhileTaskSolver {
     }
 
     public static void findMax() {
-        Scanner scanner = new Scanner(System.in);
-
         int number;
         int max = 45678987;
 
@@ -27,8 +26,6 @@ public class DoWhileTaskSolver {
     }
 
     public static void checkPassword() {
-        Scanner scanner = new Scanner(System.in);
-
         String password;
 
         do {
@@ -49,8 +46,6 @@ public class DoWhileTaskSolver {
     }
 
     public static void waitingExit() {
-        Scanner scanner = new Scanner(System.in);
-
         String command;
 
         do {
@@ -61,8 +56,6 @@ public class DoWhileTaskSolver {
     }
 
     public static void countDigits() {
-        Scanner scanner = new Scanner(System.in);
-
         int number = scanner.nextInt();
 
         int count = 0;

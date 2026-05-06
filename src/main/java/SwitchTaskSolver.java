@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 public class SwitchTaskSolver {
-
+    static Scanner scanner = new Scanner(System.in);
     public static void main(String[] args) {
 //        checkDayOfWeek();
 //        ticketsCost();
@@ -11,8 +11,6 @@ public class SwitchTaskSolver {
     }
 
     public static void checkDayOfWeek() {
-        Scanner scanner = new Scanner(System.in);
-
         int day = scanner.nextInt();
         String nameOfDay = "";
 
@@ -45,8 +43,6 @@ public class SwitchTaskSolver {
     }
 
     public static void ticketsCost() {
-        Scanner scanner = new Scanner(System.in);
-
         int day = scanner.nextInt();
         String cost = "";
 
@@ -72,8 +68,6 @@ public class SwitchTaskSolver {
     }
 
     public static void AFGrade() {
-        Scanner scanner = new Scanner(System.in);
-
         int score = scanner.nextInt();
         String grade = "";
 
@@ -110,12 +104,9 @@ public class SwitchTaskSolver {
     }
 
     public static void textCommand() {
-        Scanner scanner = new Scanner(System.in);
-
         String input = scanner.nextLine().toUpperCase();
-        Command command = Command.valueOf(input);
         String message = "";
-
+        Command command = Command.valueOf(input);
         switch (command) {
             case START -> message = "Система запущена";
             case STOP -> message = "Система остановлена";
@@ -128,8 +119,6 @@ public class SwitchTaskSolver {
     }
 
     public static void calculate() {
-        Scanner scanner = new Scanner(System.in);
-
         int number1 = scanner.nextInt();
         String op = scanner.next();
         int number2 = scanner.nextInt();

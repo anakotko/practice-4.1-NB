@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 public class IfElseTaskSolver {
-
+    static Scanner scanner = new Scanner(System.in);
     public static void main(String[] args) {
 
  //       findNumberSign();
@@ -13,8 +13,6 @@ public class IfElseTaskSolver {
     }
 
     public static void findNumberSign() {
-        Scanner scanner = new Scanner(System.in);
-
         int number = scanner.nextInt();
 
         if (number > 0 ) {
@@ -27,8 +25,6 @@ public class IfElseTaskSolver {
     }
 
     public static void findMax() {
-        Scanner scanner = new Scanner(System.in);
-
         int number1 = scanner.nextInt();
         int number2 = scanner.nextInt();
 
@@ -45,8 +41,6 @@ public class IfElseTaskSolver {
     }
 
     public static void printGrade() {
-        Scanner scanner = new Scanner(System.in);
-
         int number = scanner.nextInt();
         String grade = "";
 
@@ -71,8 +65,6 @@ public class IfElseTaskSolver {
     }
 
     public static void checkParity() {
-        Scanner scanner = new Scanner(System.in);
-
         int number = scanner.nextInt();
 //        String parity = "";
 //
@@ -88,8 +80,6 @@ public class IfElseTaskSolver {
     }
 
     public static void checkDiscount() {
-        Scanner scanner = new Scanner(System.in);
-
         int age = scanner.nextInt();
 
         if (age < 18) {
@@ -102,8 +92,6 @@ public class IfElseTaskSolver {
     }
 
     public static void checkTestResult() {
-        Scanner scanner = new Scanner(System.in);
-
         int result = scanner.nextInt();
         String grade = "";
 

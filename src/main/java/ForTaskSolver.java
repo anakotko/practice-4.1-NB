@@ -1,13 +1,13 @@
 import java.util.Scanner;
 
 public class ForTaskSolver {
-
+    static Scanner scanner = new Scanner(System.in);
     public static void main(String[] args) {
 //        numberAfterDivision();
 //        sumNumbers();
 //        multiplyTable();
-//        checkNumberIsSimple();
-        printNumbers();
+       checkNumberIsSimple();
+//        printNumbers();
     }
 
     public static void numberAfterDivision() {
@@ -19,19 +19,16 @@ public class ForTaskSolver {
     }
 
     public static void sumNumbers() {
-        Scanner scanner = new Scanner(System.in);
-
         int number = scanner.nextInt();
         int sum = 0;
 
         for (int i = 1; i <= number; i++) {
-            sum = sum + number;
+            sum = sum + i;
         }
         System.out.println(sum);
     }
 
     public static void multiplyTable() {
-        Scanner scanner = new Scanner(System.in);
         int number = scanner.nextInt();
 
         for (int i = 0; i <= 10; i++) {
@@ -41,13 +38,12 @@ public class ForTaskSolver {
     }
 
     public static void checkNumberIsSimple() {
-        Scanner scanner = new Scanner(System.in);
         int number = scanner.nextInt();
 
         boolean isPrime = true;
 
-        for (int i = 2; i <= number; i++) {
-            if (number % 2 == 0) {
+        for (int i = 2; i <= Math.sqrt(number); i++) {
+            if (number % i == 0) {
                 isPrime = false;
                 break;
             }

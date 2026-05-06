@@ -1,6 +1,7 @@
 import java.util.Scanner;
 
 public class BreakAndContinueTaskSolver {
+    static Scanner scanner = new Scanner(System.in);
     public static void main(String[] args) {
 //        sumNumbers();
 //        skippingNumbers();
@@ -9,8 +10,6 @@ public class BreakAndContinueTaskSolver {
     }
 
     public static void sumNumbers() {
-        Scanner scanner = new Scanner(System.in);
-
         int sum = 0;
 
         while (true) {
@@ -34,8 +33,6 @@ public class BreakAndContinueTaskSolver {
     }
 
     public static void positiveNumbers() {
-        Scanner scanner = new Scanner(System.in);
-
         while (true) {
             int number = scanner.nextInt();
 
@@ -52,8 +49,6 @@ public class BreakAndContinueTaskSolver {
     }
 
     public static void stop() {
-        Scanner scanner = new Scanner(System.in);
-
         String command;
 
         while (true) {
